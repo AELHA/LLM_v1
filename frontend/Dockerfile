@@ -1,7 +1,5 @@
 FROM node:20-alpine
 WORKDIR /app
-COPY package.json .
+COPY ./angular-app /app
 RUN npm install
-COPY angular-app/ ./angular-app/
-EXPOSE 4200
 CMD ["npm", "start"]

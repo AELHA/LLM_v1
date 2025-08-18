@@ -1,13 +1,21 @@
 {
-  "name": "angular-app",
-  "version": "0.0.1",
+  "name": "angular-llm-frontend",
+  "version": "1.0.0",
   "scripts": {
-    "start": "ng serve --host 0.0.0.0 --port 4200",
-    "build": "ng build --prod"
+    "start": "ng serve --host 0.0.0.0 --port 4200"
   },
   "dependencies": {
     "@angular/core": "^16.0.0",
+    "@angular/platform-browser": "^16.0.0",
+    "@angular/forms": "^16.0.0",
     "@angular/common": "^16.0.0",
-    "rxjs": "^7.8.0"
+    "@angular/platform-browser-dynamic": "^16.0.0",
+    "@angular/compiler": "^16.0.0",
+    "rxjs": "^7.0.0",
+    "zone.js": "^0.13.0"
+  },
+  "devDependencies": {
+    "@angular/cli": "^16.0.0",
+    "typescript": "~5.0.0"
   }
 }
